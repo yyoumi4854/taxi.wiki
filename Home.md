@@ -15,4 +15,4 @@
 - react-navigation 커스텀
 - svg 설정
 - [react native cli에서 navigation 설치 및 설정하기](https://development-piece.tistory.com/436)
-- [vg사용하는 방법 및 react-navigation 커스텀](https://development-piece.tistory.com/437)
+- [svg사용하는 방법 및 react-navigation 커스텀](https://development-piece.tistory.com/437)
